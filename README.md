@@ -23,4 +23,3 @@ küçük ve öğretici bir NumPy simülasyonu hazırladım.
 📌 Amaç: paper implementasyonu yapmak değil,
 makaledeki ana fikri sezgisel olarak görmek ve anlatmak.
 
-Notebook ve kodlar paylaşımda 👇
